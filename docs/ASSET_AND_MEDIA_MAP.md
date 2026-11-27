@@ -1,0 +1,280 @@
+# Visual, Audio & Data Asset Map — PixelBoard
+
+Use these **real extracted files** directly in the app instead of drawing placeholders.
+
+## Audio & Sound Effects (4)
+- `app/src/main/res/raw/raw_0x7f13006d.jpg` (67 KB) [restored from `res/1_C.jpg`]
+- `app/src/main/res/raw/raw_0x7f130072.jpg` (16 KB) [restored from `res/HMz.jpg`]
+- `app/src/main/res/raw/raw_0x7f13006e.jpg` (9 KB) [restored from `res/C3l.jpg`]
+- `app/src/main/res/raw/raw_0x7f130073.jpg` (4 KB) [restored from `res/-x5.jpg`]
+
+## Images, Sprites, Backgrounds & UI Art (126)
+- `app/src/main/assets/no_suggestions_background_ghost.gif` (1013x208px, 48 KB)
+- `app/src/main/assets/interstitial_foreground_beaker.gif` (192x192px, 33 KB)
+- `app/src/main/assets/interstitial_background_bubbles.gif` (599x167px, 29 KB)
+- `app/src/main/assets/oscillating_ghost.gif` (92x52px, 19 KB)
+- `app/src/main/res/drawable/drawable_0x7f080556.webp` (288x288px, 8 KB) [restored from `res/oca.webp`]
+- `app/src/main/res/drawable/drawable_0x7f080755.jpg` (331x404px, 10 KB) [restored from `res/Ok9.jpg`]
+- `app/src/main/res/drawable/drawable_0x7f080545.webp` (168x222px, 6 KB) [restored from `res/IYz.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805f6.webp` (602x180px, 5 KB) [restored from `res/vMq.webp`]
+- `app/src/main/res/mipmap-xxxhdpi/mipmap_0x7f110002.webp` (432x432px, 7 KB) [restored from `res/aQv.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0801e4.9.png` (48x48px, 286 B) [restored from `res/opy.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f0801e9.png` (128x128px, 275 B) [restored from `res/pk9.png`]
+- `app/src/main/res/drawable/drawable_0x7f0801ea.png` (128x128px, 476 B) [restored from `res/tGL.png`]
+- `app/src/main/res/drawable/drawable_0x7f0801ef.png` (128x128px, 785 B) [restored from `res/j4u.png`]
+- `app/src/main/res/drawable/drawable_0x7f0801f0.png` (128x128px, 946 B) [restored from `res/8hL.png`]
+- `app/src/main/res/drawable/drawable_0x7f0801f1.9.png` (108x108px, 2 KB) [restored from `res/NAx.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f0801f2.9.png` (108x108px, 2 KB) [restored from `res/MFp.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f0801f5.9.png` (72x72px, 237 B) [restored from `res/gj2.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f0801fc.png` (96x96px, 224 B) [restored from `res/kp-.png`]
+- `app/src/main/res/drawable/drawable_0x7f080209.9.png` (2x2px, 171 B) [restored from `res/1e9.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f08020a.9.png` (18x18px, 245 B) [restored from `res/s3O.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f08020b.9.png` (18x18px, 221 B) [restored from `res/X3M.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f08020c.9.png` (18x18px, 212 B) [restored from `res/Y7y.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f08020d.9.png` (18x18px, 212 B) [restored from `res/x3E.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f080210.9.png` (42x126px, 260 B) [restored from `res/o9y.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f080211.9.png` (42x126px, 258 B) [restored from `res/3u9.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f080214.9.png` (192x72px, 1 KB) [restored from `res/Lia.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f080215.9.png` (192x96px, 2 KB) [restored from `res/1If.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f080219.png` (36x96px, 322 B) [restored from `res/NGs.png`]
+- `app/src/main/res/drawable/drawable_0x7f08021a.png` (48x48px, 415 B) [restored from `res/KMr.png`]
+- `app/src/main/res/drawable/drawable_0x7f08021b.png` (72x72px, 631 B) [restored from `res/Pbs.png`]
+- `app/src/main/res/drawable/drawable_0x7f08021c.9.png` (30x36px, 210 B) [restored from `res/62z.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f08021d.9.png` (30x36px, 207 B) [restored from `res/nIJ.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f080221.9.png` (72x96px, 437 B) [restored from `res/wLL.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f080226.9.png` (94x64px, 813 B) [restored from `res/7_t.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f080228.9.png` (48x48px, 202 B) [restored from `res/GtE.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f08022a.png` (176x88px, 513 B) [restored from `res/u3N.png`]
+- `app/src/main/res/drawable/drawable_0x7f08022b.png` (60x72px, 753 B) [restored from `res/jWx.png`]
+- `app/src/main/res/drawable/drawable_0x7f08022c.png` (176x88px, 513 B) [restored from `res/MQE.png`]
+- `app/src/main/res/drawable/drawable_0x7f08022d.9.png` (38x33px, 199 B) [restored from `res/Noy.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f08022e.9.png` (38x33px, 200 B) [restored from `res/EA2.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f08022f.9.png` (36x10px, 187 B) [restored from `res/X4d.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f080230.9.png` (36x10px, 186 B) [restored from `res/yYT.9.png`]
+- `app/src/main/res/drawable/drawable_0x7f0802b6.webp` (64x64px, 1 KB) [restored from `res/XcY.webp`]
+- `app/src/main/res/drawable/drawable_0x7f08037c.png` (144x144px, 222 B) [restored from `res/ZDJ.png`]
+- `app/src/main/res/drawable/drawable_0x7f08037e.png` (144x144px, 222 B) [restored from `res/8wm.png`]
+- `app/src/main/res/drawable/drawable_0x7f08037f.png` (144x144px, 222 B) [restored from `res/up5.png`]
+- `app/src/main/res/drawable/drawable_0x7f080380.png` (128x128px, 489 B) [restored from `res/iQj.png`]
+- `app/src/main/res/drawable/drawable_0x7f080520.webp` (36x18px, 218 B) [restored from `res/JjT.webp`]
+- `app/src/main/res/drawable/drawable_0x7f080521.webp` (36x18px, 222 B) [restored from `res/WaJ.webp`]
+- `app/src/main/res/drawable/drawable_0x7f080542.webp` (88x88px, 974 B) [restored from `res/H9F.webp`]
+- `app/src/main/res/drawable/drawable_0x7f080543.webp` (88x88px, 844 B) [restored from `res/JwZ.webp`]
+- `app/src/main/res/drawable/drawable_0x7f080544.webp` (88x88px, 704 B) [restored from `res/ANo.webp`]
+- `app/src/main/res/drawable/drawable_0x7f080546.webp` (88x88px, 682 B) [restored from `res/xVN.webp`]
+- `app/src/main/res/drawable/drawable_0x7f080547.png` (88x88px, 945 B) [restored from `res/nhl.png`]
+- `app/src/main/res/drawable/drawable_0x7f080548.png` (96x96px, 645 B) [restored from `res/w9k.png`]
+- `app/src/main/res/drawable/drawable_0x7f080549.png` (88x88px, 1 KB) [restored from `res/VWl.png`]
+- `app/src/main/res/drawable/drawable_0x7f08054a.webp` (88x88px, 740 B) [restored from `res/am6.webp`]
+- `app/src/main/res/drawable/drawable_0x7f08054b.webp` (72x72px, 450 B) [restored from `res/QPs.webp`]
+- `app/src/main/res/drawable/drawable_0x7f08054c.webp` (72x72px, 450 B) [restored from `res/7Ib.webp`]
+- `app/src/main/res/drawable/drawable_0x7f08054d.webp` (88x88px, 832 B) [restored from `res/XEj.webp`]
+- `app/src/main/res/drawable/drawable_0x7f080555.webp` (48x41px, 372 B) [restored from `res/SHI.webp`]
+- `app/src/main/res/drawable/drawable_0x7f080558.webp` (49x42px, 348 B) [restored from `res/14U.webp`]
+- `app/src/main/res/drawable/drawable_0x7f080559.webp` (49x42px, 72 B) [restored from `res/rhN.webp`]
+- `app/src/main/res/drawable/drawable_0x7f080565.png` (72x72px, 125 B) [restored from `res/BOH.png`]
+- `app/src/main/res/drawable/drawable_0x7f080566.png` (72x73px, 128 B) [restored from `res/rUZ.png`]
+- `app/src/main/res/drawable/drawable_0x7f080567.webp` (72x72px, 1 KB) [restored from `res/L0S.webp`]
+- `app/src/main/res/drawable/drawable_0x7f080569.webp` (48x34px, 232 B) [restored from `res/fLo.webp`]
+- `app/src/main/res/drawable/drawable_0x7f08056a.webp` (44x26px, 182 B) [restored from `res/qrn.webp`]
+- `app/src/main/res/drawable/drawable_0x7f08056b.webp` (48x34px, 274 B) [restored from `res/Nvw.webp`]
+- `app/src/main/res/drawable/drawable_0x7f08056c.webp` (44x26px, 186 B) [restored from `res/aO5.webp`]
+- `app/src/main/res/drawable/drawable_0x7f08056d.webp` (48x34px, 232 B) [restored from `res/BnN.webp`]
+- `app/src/main/res/drawable/drawable_0x7f08056e.webp` (44x26px, 176 B) [restored from `res/FNl.webp`]
+- `app/src/main/res/drawable/drawable_0x7f08056f.webp` (48x34px, 280 B) [restored from `res/Fhs.webp`]
+- `app/src/main/res/drawable/drawable_0x7f080570.webp` (44x26px, 178 B) [restored from `res/TEv.webp`]
+- `app/src/main/res/drawable/drawable_0x7f080572.webp` (68x56px, 630 B) [restored from `res/-v_.webp`]
+- `app/src/main/res/drawable/drawable_0x7f080573.webp` (68x56px, 638 B) [restored from `res/_4l.webp`]
+- `app/src/main/res/drawable/drawable_0x7f080578.webp` (40x37px, 408 B) [restored from `res/Aq_.webp`]
+- `app/src/main/res/drawable/drawable_0x7f08057e.webp` (72x72px, 234 B) [restored from `res/VMO.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805b0.png` (94x79px, 1 KB) [restored from `res/iCV.png`]
+- `app/src/main/res/drawable/drawable_0x7f0805b1.png` (28x35px, 290 B) [restored from `res/J_p.png`]
+- `app/src/main/res/drawable/drawable_0x7f0805b2.png` (28x35px, 298 B) [restored from `res/TEu.png`]
+- `app/src/main/res/drawable/drawable_0x7f0805b4.png` (71x72px, 491 B) [restored from `res/1GF.png`]
+- `app/src/main/res/drawable/drawable_0x7f0805b5.png` (62x62px, 577 B) [restored from `res/NWS.png`]
+- `app/src/main/res/drawable/drawable_0x7f0805ba.png` (74x75px, 472 B) [restored from `res/94H.png`]
+- `app/src/main/res/drawable/drawable_0x7f0805bb.webp` (72x72px, 820 B) [restored from `res/1fe.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805bc.webp` (48x48px, 386 B) [restored from `res/91l.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805bd.webp` (84x84px, 964 B) [restored from `res/eMK.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805be.webp` (60x60px, 928 B) [restored from `res/Zr-.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805bf.webp` (84x84px, 1 KB) [restored from `res/ACT.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805c4.webp` (62x66px, 470 B) [restored from `res/lbx.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805c5.webp` (82x94px, 600 B) [restored from `res/g0j.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805c6.webp` (82x94px, 508 B) [restored from `res/C8N.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805c7.webp` (82x94px, 506 B) [restored from `res/TE3.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805c8.webp` (82x94px, 504 B) [restored from `res/ghh.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805c9.webp` (82x94px, 614 B) [restored from `res/1Wf.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805cc.webp` (48x48px, 304 B) [restored from `res/nSu.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805cd.webp` (84x84px, 384 B) [restored from `res/Myo.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805ce.webp` (84x84px, 562 B) [restored from `res/heC.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805cf.webp` (84x84px, 336 B) [restored from `res/wwa.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805d2.webp` (84x84px, 132 B) [restored from `res/GYm.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805d3.webp` (34x20px, 232 B) [restored from `res/nVX.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805d4.webp` (92x20px, 358 B) [restored from `res/2Gv.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805d5.webp` (50x70px, 500 B) [restored from `res/Uic.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805d6.webp` (18x74px, 292 B) [restored from `res/MUl.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805d7.webp` (118x66px, 626 B) [restored from `res/ERa.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805d8.webp` (80x20px, 418 B) [restored from `res/pYB.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805d9.webp` (72x72px, 464 B) [restored from `res/sIq.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805da.webp` (60x60px, 184 B) [restored from `res/5_5.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805db.webp` (73x72px, 268 B) [restored from `res/nmi.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805dc.webp` (60x60px, 456 B) [restored from `res/YQE.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805dd.webp` (72x72px, 246 B) [restored from `res/XrM.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805de.webp` (98x84px, 620 B) [restored from `res/QBm.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805df.webp` (98x84px, 1 KB) [restored from `res/GJx.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805e0.webp` (72x72px, 312 B) [restored from `res/uNd.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805e1.webp` (72x66px, 294 B) [restored from `res/eGa.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805f5.webp` (96x96px, 212 B) [restored from `res/KVk.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805f7.webp` (72x72px, 584 B) [restored from `res/akw.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805f8.webp` (87x72px, 828 B) [restored from `res/vYZ.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805f9.webp` (152x152px, 2 KB) [restored from `res/W5s.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0805fe.webp` (152x152px, 1 KB) [restored from `res/4Rk.webp`]
+- `app/src/main/res/drawable/drawable_0x7f080602.webp` (135x135px, 876 B) [restored from `res/ctj.webp`]
+- `app/src/main/res/drawable/drawable_0x7f0806a3.png` (96x96px, 3 KB) [restored from `res/tcg.png`]
+- `app/src/main/res/drawable/drawable_0x7f0806cc.png` (96x96px, 332 B) [restored from `res/e_z.png`]
+- `app/src/main/res/drawable/drawable_0x7f0806fe.png` (96x96px, 974 B) [restored from `res/727.png`]
+- `app/src/main/res/drawable/drawable_0x7f080765.webp` (48x27px, 304 B) [restored from `res/A9o.webp`]
+- `app/src/main/res/mipmap-xxxhdpi/mipmap_0x7f110001.webp` (432x432px, 412 B) [restored from `res/uRn.webp`]
+
+## Fonts (1)
+- `app/src/main/res/font/font_0x7f090048.ttf` (100 KB) [restored from `res/dMC.ttf`]
+
+## Stage, Level & Config Data Files (137)
+- `app/src/main/assets/emoji_superpacks_manifest_20250115185814.json`
+- `app/src/main/assets/decision_rules.bin` (76 B)
+- `app/src/main/assets/emoji_en_us_20250115185814.zip` (88 KB)
+- `app/src/main/assets/theme/style_sheet_default.binarypb` (42 KB)
+- `app/src/main/assets/theme/style_sheet_dynamic_color_rules.binarypb` (26 KB)
+- `app/src/main/assets/dexopt/baseline.prof` (16 KB)
+- `app/src/main/assets/theme/style_sheet_android_xr_rules_border.binarypb` (5 KB)
+- `app/src/main/assets/theme/style_sheet_default_light.binarypb` (4 KB)
+- `app/src/main/assets/dexopt/baseline.profm` (306 B)
+- `app/src/main/assets/empty_asset_generated_by_bazel~` (0 B)
+- `app/src/main/assets/phenotype/com_google_android_gms_auth_account_client_package_metadata.binarypb` (68 B)
+- `app/src/main/assets/phenotype/com_google_android_gms_clearcut_client_package_metadata.binarypb` (144 B)
+- `app/src/main/assets/phenotype/com_google_android_gms_droidguardclient_package_metadata.binarypb` (104 B)
+- `app/src/main/assets/phenotype/com_google_android_gms_icing_mdd_package_metadata.binarypb` (51 B)
+- `app/src/main/assets/phenotype/com_google_android_gms_learning_package_metadata.binarypb` (68 B)
+- `app/src/main/assets/phenotype/com_google_android_inputmethod_latin_package_metadata.binarypb` (171 B)
+- `app/src/main/assets/phenotype/com_google_android_libraries_consentverifier_package_metadata.binarypb` (56 B)
+- `app/src/main/assets/phenotype/com_google_android_libraries_performance_primes_package_metadata.binarypb` (80 B)
+- `app/src/main/assets/theme/style_sheet_android_xr_dark.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_android_xr_dark_border.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_android_xr_light.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_android_xr_light_border.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_android_xr_rules.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_color_black.binarypb` (430 B)
+- `app/src/main/assets/theme/style_sheet_color_black_border.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_color_blue.binarypb` (543 B)
+- `app/src/main/assets/theme/style_sheet_color_blue_border.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_color_blue_grey.binarypb` (574 B)
+- `app/src/main/assets/theme/style_sheet_color_blue_grey_border.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_color_brown.binarypb` (615 B)
+- `app/src/main/assets/theme/style_sheet_color_brown_border.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_color_common.binarypb` (1 KB)
+- `app/src/main/assets/theme/style_sheet_color_cyan.binarypb` (533 B)
+- `app/src/main/assets/theme/style_sheet_color_cyan_border.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_color_deep_purple.binarypb` (514 B)
+- `app/src/main/assets/theme/style_sheet_color_deep_purple_border.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_color_expression_dark.binarypb` (81 B)
+- `app/src/main/assets/theme/style_sheet_color_expression_light.binarypb` (138 B)
+- `app/src/main/assets/theme/style_sheet_color_green.binarypb` (614 B)
+- `app/src/main/assets/theme/style_sheet_color_green_border.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_color_label_black.binarypb` (377 B)
+- `app/src/main/assets/theme/style_sheet_color_label_white.binarypb` (340 B)
+- `app/src/main/assets/theme/style_sheet_color_light_pink.binarypb` (492 B)
+- `app/src/main/assets/theme/style_sheet_color_light_pink_border.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_color_pink.binarypb` (471 B)
+- `app/src/main/assets/theme/style_sheet_color_pink_border.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_color_red.binarypb` (471 B)
+- `app/src/main/assets/theme/style_sheet_color_red_border.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_color_rules.binarypb` (2 KB)
+- `app/src/main/assets/theme/style_sheet_color_rules_border.binarypb` (63 B)
+- `app/src/main/assets/theme/style_sheet_color_sand.binarypb` (1 KB)
+- `app/src/main/assets/theme/style_sheet_color_sand_border.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_color_teal.binarypb` (470 B)
+- `app/src/main/assets/theme/style_sheet_color_teal_border.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_default_border.binarypb` (3 KB)
+- `app/src/main/assets/theme/style_sheet_default_bottom_row_bottom_gap_4dp.binarypb` (39 B)
+- `app/src/main/assets/theme/style_sheet_default_foldable_keyboard_width_large.binarypb` (47 B)
+- `app/src/main/assets/theme/style_sheet_default_foldable_keyboard_width_large_portrait.binarypb` (47 B)
+- `app/src/main/assets/theme/style_sheet_default_foldable_keyboard_width_medium.binarypb` (47 B)
+- `app/src/main/assets/theme/style_sheet_default_foldable_keyboard_width_small.binarypb` (47 B)
+- `app/src/main/assets/theme/style_sheet_default_no_key_shadow.binarypb` (150 B)
+- `app/src/main/assets/theme/style_sheet_default_pill_shaped_key_border.binarypb` (1 KB)
+- `app/src/main/assets/theme/style_sheet_default_pill_shaped_key_borderless.binarypb` (1 KB)
+- `app/src/main/assets/theme/style_sheet_default_silk_key_press.binarypb` (230 B)
+- `app/src/main/assets/theme/style_sheet_default_split_foldable_keyboard_width_large.binarypb` (47 B)
+- `app/src/main/assets/theme/style_sheet_default_split_foldable_keyboard_width_medium.binarypb` (47 B)
+- `app/src/main/assets/theme/style_sheet_default_split_foldable_keyboard_width_small.binarypb` (47 B)
+- `app/src/main/assets/theme/style_sheet_default_split_tablet_keyboard_width_large.binarypb` (47 B)
+- `app/src/main/assets/theme/style_sheet_default_split_tablet_keyboard_width_medium.binarypb` (47 B)
+- `app/src/main/assets/theme/style_sheet_default_split_tablet_keyboard_width_small.binarypb` (47 B)
+- `app/src/main/assets/theme/style_sheet_default_sw400.binarypb` (96 B)
+- `app/src/main/assets/theme/style_sheet_default_sw600.binarypb` (47 B)
+- `app/src/main/assets/theme/style_sheet_default_sw768.binarypb` (47 B)
+- `app/src/main/assets/theme/style_sheet_default_tablet_keyboard_width_extra_large.binarypb` (47 B)
+- `app/src/main/assets/theme/style_sheet_default_tablet_keyboard_width_large.binarypb` (47 B)
+- `app/src/main/assets/theme/style_sheet_default_tablet_keyboard_width_medium.binarypb` (47 B)
+- `app/src/main/assets/theme/style_sheet_default_tablet_keyboard_width_small.binarypb` (132 B)
+- `app/src/main/assets/theme/style_sheet_dynamic_color_dark.binarypb` (1 KB)
+- `app/src/main/assets/theme/style_sheet_dynamic_color_dark_border.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_dynamic_color_light.binarypb` (1 KB)
+- `app/src/main/assets/theme/style_sheet_dynamic_color_light_border.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_dynamic_color_rules_border.binarypb` (348 B)
+- `app/src/main/assets/theme/style_sheet_dynamic_compatible_themes_color_rules.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_google_blue_dark.binarypb` (1 KB)
+- `app/src/main/assets/theme/style_sheet_google_blue_dark_border.binarypb` (108 B)
+- `app/src/main/assets/theme/style_sheet_google_blue_light.binarypb` (1 KB)
+- `app/src/main/assets/theme/style_sheet_google_blue_light_border.binarypb` (108 B)
+- `app/src/main/assets/theme/style_sheet_google_blue_rules.binarypb` (142 B)
+- `app/src/main/assets/theme/style_sheet_gradient_dark_border_override.binarypb` (51 B)
+- `app/src/main/assets/theme/style_sheet_gradient_dark_override.binarypb` (3 KB)
+- `app/src/main/assets/theme/style_sheet_gradient_light_border_override.binarypb` (51 B)
+- `app/src/main/assets/theme/style_sheet_gradient_light_override.binarypb` (3 KB)
+- `app/src/main/assets/theme/style_sheet_holo_blue.binarypb` (988 B)
+- `app/src/main/assets/theme/style_sheet_holo_blue_border.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_holo_rules.binarypb` (574 B)
+- `app/src/main/assets/theme/style_sheet_holo_white.binarypb` (2 KB)
+- `app/src/main/assets/theme/style_sheet_holo_white_border.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_landscape_user_image_border_override.binarypb` (0 B)
+- `app/src/main/assets/theme/style_sheet_landscape_user_image_override.binarypb` (1 KB)
+- `app/src/main/assets/theme/style_sheet_material3_dark.binarypb` (1 KB)
+- `app/src/main/assets/theme/style_sheet_material3_dark_border.binarypb` (88 B)
+- `app/src/main/assets/theme/style_sheet_material3_light.binarypb` (1 KB)
+- `app/src/main/assets/theme/style_sheet_material3_light_border.binarypb` (88 B)
+- `app/src/main/assets/theme/style_sheet_material_dark.binarypb` (1 KB)
+- `app/src/main/assets/theme/style_sheet_material_dark_border.binarypb` (229 B)
+- `app/src/main/assets/theme/style_sheet_material_light.binarypb` (1 KB)
+- `app/src/main/assets/theme/style_sheet_material_light_border.binarypb` (121 B)
+- `app/src/main/assets/theme/style_sheet_material_rules.binarypb` (363 B)
+- `app/src/main/assets/theme/style_sheet_no_background.binarypb` (91 B)
+- `app/src/main/assets/theme/style_sheet_oppo_override.binarypb` (1 KB)
+- `app/src/main/assets/theme/style_sheet_xiaomi_border_override.binarypb` (1 KB)
+- `app/src/main/assets/theme/style_sheet_xiaomi_override.binarypb` (3 KB)
+- `app/src/main/assets/theme/theme_package_metadata_android_xr_dark_base.binarypb` (547 B)
+- `app/src/main/assets/theme/theme_package_metadata_android_xr_light_base.binarypb` (554 B)
+- `app/src/main/assets/theme/theme_package_metadata_color_black.binarypb` (273 B)
+- `app/src/main/assets/theme/theme_package_metadata_color_blue.binarypb` (271 B)
+- `app/src/main/assets/theme/theme_package_metadata_color_blue_grey.binarypb` (281 B)
+- `app/src/main/assets/theme/theme_package_metadata_color_brown.binarypb` (273 B)
+- `app/src/main/assets/theme/theme_package_metadata_color_cyan.binarypb` (274 B)
+- `app/src/main/assets/theme/theme_package_metadata_color_deep_purple.binarypb` (285 B)
+- `app/src/main/assets/theme/theme_package_metadata_color_green.binarypb` (273 B)
+- `app/src/main/assets/theme/theme_package_metadata_color_light_pink.binarypb` (286 B)
+- `app/src/main/assets/theme/theme_package_metadata_color_pink.binarypb` (271 B)
+- `app/src/main/assets/theme/theme_package_metadata_color_red.binarypb` (269 B)
+- `app/src/main/assets/theme/theme_package_metadata_color_sand.binarypb` (274 B)
+- `app/src/main/assets/theme/theme_package_metadata_color_teal.binarypb` (271 B)
+- `app/src/main/assets/theme/theme_package_metadata_dynamic_color_dark_base.binarypb` (443 B)
+- `app/src/main/assets/theme/theme_package_metadata_dynamic_color_light_base.binarypb` (448 B)
+- `app/src/main/assets/theme/theme_package_metadata_google_blue_dark.binarypb` (239 B)
+- `app/src/main/assets/theme/theme_package_metadata_google_blue_light.binarypb` (243 B)
+- `app/src/main/assets/theme/theme_package_metadata_holo_blue.binarypb` (304 B)
+- `app/src/main/assets/theme/theme_package_metadata_holo_white.binarypb` (306 B)
+- `app/src/main/assets/theme/theme_package_metadata_material3_dark_base.binarypb` (460 B)
+- `app/src/main/assets/theme/theme_package_metadata_material3_light_base.binarypb` (467 B)
+- `app/src/main/assets/theme/theme_package_metadata_material_dark.binarypb` (274 B)
+- `app/src/main/assets/theme/theme_package_metadata_material_light.binarypb` (279 B)
+- `app/src/main/assets/theme/theme_package_metadata_no_background.binarypb` (36 B)
+
